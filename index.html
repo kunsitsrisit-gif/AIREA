@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Ferias y Fiestas del Tolima | Planifica tu Ruta con CaribeColombia</title>
+    <meta name="description" content="Descubre la magia folclórica de Colombia. Planifica tu viaje a las mejores ferias y fiestas del Tolima con la asesoría experta y personalizada de CaribeColombia.">
+    <meta name="keywords" content="ferias y fiestas del tolima, caribecolombia, turismo cultural colombia, festival folclorico ibague, san pedro tolima, viajes culturales">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="index.html">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ferias y Fiestas del Tolima | CaribeColombia">
+    <meta property="og:description" content="Asesoría experta y rutas personalizadas para vivir las tradiciones y eventos culturales más importantes del Tolima.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #0f172a;
+            --accent: #ea580c;
+            --accent-hover: #c2410c;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --max-width: 1140px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Navbar & Header */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .header-info {
+            font-size: 14px;
+            color: var(--text-light);
+            text-align: right;
+        }
+
+        .header-info strong {
+            color: var(--text-dark);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #0f172aee 0%, #1e293bee 100%), url('https://images.unsplash.com/photo-1590001155093-a3c66ab0c3ff?q=80&w=1920&auto=format&fit=crop') no-repeat center center/cover;
+            color: var(--white);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 35px;
+            font-weight: 300;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--white);
+            padding: 15px 35px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-cta:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Sections General */
+        section {
+            padding: 80px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            color: var(--primary);
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        /* Beneficios */
+        .bg-grid {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 8px;
+            border-top: 4px solid var(--accent);
+        }
+
+        .benefit-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* Servicios / Propuesta de Valor */
+        .services-section {
+            background-color: var(--bg-light);
+        }
+
+        .services-container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .services-content h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .services-content p {
+            color: var(--text-light);
+            margin-bottom: 25px;
+        }
+
+        /* Prueba Social */
+        .testimonials-grid {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            border: 1px solid #e2e8f0;
+            padding: 30px;
+            border-radius: 8px;
+            background-color: var(--white);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+        }
+
+        .testimonial-card .author {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--accent);
+        }
+
+        /* Formulario de Contacto */
+        .contact-section {
+            background-color: var(--primary);
+            color: var(--white);
+        }
+
+        .contact-section .section-title {
+            color: var(--white);
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            color: var(--text-dark);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 15px;
+        }
+
+        .form-control:focus {
+            outline: 2px solid var(--accent);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+
+        .checkbox-group input {
+            margin-top: 4px;
+        }
+
+        .checkbox-group label {
+            font-size: 13px;
+            color: var(--text-light);
+            line-height: 1.4;
+        }
+
+        .checkbox-group a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background-color: var(--accent);
+            color: var(--white);
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Información Corporativa y Transparencia */
+        .transparency-section {
+            background-color: var(--bg-light);
+            font-size: 15px;
+        }
+
+        .transparency-grid {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 30px;
+        }
+
+        .info-box h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-box p {
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: #94a3b8;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid #1e293b;
+            font-size: 14px;
+        }
+
+        .footer-links {
+            margin-bottom: 20px;
+        }
+
+        .footer-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            .header-info {
+                text-align: center;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+            .services-container {
+                grid-template-columns: 1fr;
+            }
+            .form-container {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="brand">Caribe<span>Colombia</span></a>
+            <div class="header-info">
+                Atención: <strong>Todos los días 8:00am a 5:00pm</strong><br>
+                Línea Directa: <strong>3124536789</strong>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-container">
+                <h1>Planifica tu Viaje a las Ferias y Fiestas del Tolima</h1>
+                <p>Te conectamos de manera clara y honesta con la riqueza cultural de Colombia. Diseñamos itinerarios a tu medida para que vivas festivales inolvidables sin sorpresas ocultas.</p>
+                <button class="btn-cta" onclick="scrollToForm()">Reserva tu Asesoría de Viaje Cultural</button>
+            </div>
+        </section>
+
+        <section id="beneficios">
+            <h2 class="section-title">Por qué planificar con nosotros</h2>
+            <div class="bg-grid">
+                <div class="benefit-card">
+                    <h3>Información Transparente</h3>
+                    <p>Accede a guías detalladas con cronogramas oficiales, ubicaciones exactas y recomendaciones verídicas para cada festival cultural.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Rutas Optimizadas</h3>
+                    <p>Ahorra tiempo y recursos con planes de viaje diseñados con logística real para optimizar traslados y estadías en el Tolima.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>Enfoque 100% Cultural</h3>
+                    <p>Nuestra prioridad es la preservación y divulgación del folclor colombiano, conectándote con las raíces auténticas de la región.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="services-section" id="servicios">
+            <h2 class="section-title">Nuestra Propuesta de Valor</h2>
+            <div class="services-container">
+                <div class="services-content">
+                    <h3>Consultoría en Itinerarios Folclóricos</h3>
+                    <p>Te ayudamos a estructurar tu agenda paso a paso para eventos insignia como el Festival Folclórico Colombiano y las tradicionales fiestas de San Pedro. Analizamos tus necesidades reales de viaje.</p>
+                    
+                    <h3>Conexión Regional Directa</h3>
+                    <p>Proveemos datos validados sobre hospedajes tradicionales, guías locales certificados y puntos clave de encuentro para salvaguardar tu experiencia y comodidad en todo momento.</p>
+                </div>
+                <div class="services-content" style="background: #e2e8f0; height: 300px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--text-light); font-weight: 500;">
+                    Espacio Ilustrativo de Rutas Culturales
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonios">
+            <h2 class="section-title">Comentarios de Viajeros</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"La estructura de la ruta e indicaciones para asistir al desfile folclórico en Ibagué fueron precisas. Nos ayudó a viajar organizados desde Bogotá."</p>
+                    <div class="author">- Carlos M., Viajero Nacional</div>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Excelente atención telefónica en los horarios establecidos. La información sobre las festividades regionales coincide plenamente con la realidad."</p>
+                    <div class="author">- Marta H., Gestora Cultural</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contacto">
+            <h2 class="section-title">Solicita tu Asesoría Personalizada</h2>
+            <div class="form-container">
+                <form id="leadForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" class="form-control" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label for="correo">Correo Electrónico</label>
+                        <input type="email" id="correo" class="form-control" required placeholder="Ej. juan@gmail.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / Celular</label>
+                        <input type="tel" id="telefono" class="form-control" required placeholder="Ej. 3124536789">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">¿Qué festividad deseas visitar?</label>
+                        <textarea id="mensaje" class="form-control" rows="4" placeholder="Cuéntanos tus planes de viaje..."></textarea>
+                    </div>
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="politica" required>
+                        <label for="politica">Consiento el tratamiento de mis datos de acuerdo con la <a href="politica-de-privacidad.html" target="_blank">Política de Privacidad</a> y acepto los <a href="terminos-y-condiciones.html" target="_blank">Términos y Condiciones</a>.</label>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Solicitud de Información</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="transparency-section">
+            <div class="transparency-grid">
+                <div class="info-box">
+                    <h4>Responsable Legal</h4>
+                    <p>CAROL RAMIREZ PARRA</p>
+                </div>
+                <div class="info-box">
+                    <h4>Ubicación Física</h4>
+                    <p>CALLE 62 D BIS SUR 90-21<br>BOGOTA-COLOMBIA</p>
+                </div>
+                <div class="info-box">
+                    <h4>Contacto Oficial</h4>
+                    <p>kunsitsrisit@gmail.com<br>Tel: 3124536789</p>
+                </div>
+                <div class="info-box">
+                    <h4>Canal de Atención</h4>
+                    <p>Todos los días de la semana de 8:00am a 5:00pm</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="index.html">Inicio</a>
+            <a href="politica-de-privacidad.html">Política de Privacidad</a>
+            <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+        </div>
+        <p>&copy; 2026 CaribeColombia - CAROL RAMIREZ PARRA. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        function scrollToForm() {
+            document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            alert('Gracias por tu interés. Nos comunicaremos contigo en el horario de atención establecido para brindarte asesoría.');
+            document.getElementById('leadForm').reset();
+        }
+    </script>
+</body>
+</html>
